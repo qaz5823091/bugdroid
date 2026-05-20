@@ -1,0 +1,18 @@
+{
+  "name": "bugdroid",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Android Bugdroid walking in three.js — model built in Blender via MCP",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "vite build",
+    "preview": "vite preview --host 0.0.0.0"
+  },
+  "dependencies": {
+    "three": "^0.169.0"
+  },
+  "devDependencies": {
+    "vite": "^5.4.0"
+  }
+}
