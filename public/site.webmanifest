@@ -1,0 +1,15 @@
+{
+  "name": "小綠人散步",
+  "short_name": "小綠人散步",
+  "description": "小綠人 Bugdroid 在網頁上散步。點擊螢幕左右側讓他走過去，手機可開啟陀螺儀傾斜操控。",
+  "lang": "zh-Hant",
+  "start_url": "/",
+  "display": "standalone",
+  "theme_color": "#A4C639",
+  "background_color": "#E0F4FF",
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/favicon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "/favicon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
